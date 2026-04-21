@@ -1,0 +1,213 @@
+@charset "UTF-8";
+
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	margin: 0;
+	padding: 0;
+	background-color: #f7f7f7;
+	text-align: center;
+}
+
+h2 {
+	margin-top: 30px;
+	color: #2c3e50;
+}
+
+.flex-box {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 20px;
+	padding: 40px;
+}
+
+.child {
+	background-color: #fff;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	width: 260px;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.child:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.child img {
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+}
+
+.highlight {
+	font-weight: bold;
+	color: #34495e;
+	padding: 10px;
+	font-size: 1.1rem;
+	background-color: #ecf0f1;
+}
+
+a {
+	text-decoration: none;
+	color: #2980b9;
+}
+
+a.logout-btn {
+	display: inline-block;
+	margin-top: 30px;
+	padding: 10px 20px;
+	border-radius: 6px;
+	background-color: #e74c3c;
+	color: white;
+	font-weight: bold;
+	transition: background-color 0.3s ease;
+}
+
+a.logout-btn:hover {
+	background-color: #c0392b;
+}
+
+/* Style nút bấm */
+#btnUserInfo {
+	background: linear-gradient(135deg, #4CAF50, #2E7D32);
+	border: none;
+	color: white;
+	padding: 12px 28px;
+	font-size: 16px;
+	font-weight: 600;
+	border-radius: 8px;
+	cursor: pointer;
+	box-shadow: 0 4px 8px rgba(46, 125, 50, 0.4);
+	transition: background 0.3s ease, box-shadow 0.3s ease;
+	user-select: none;
+}
+
+#btnUserInfo:hover {
+	background: linear-gradient(135deg, #66BB6A, #388E3C);
+	box-shadow: 0 6px 14px rgba(56, 142, 60, 0.6);
+}
+
+/* Style vùng hiển thị kết quả */
+#userInfoResult {
+	margin-top: 20px;
+	padding: 16px 24px;
+	background: #f0f4f8;
+	border-radius: 10px;
+	box-shadow: 0 4px 12px rgba(0, 123, 255, 0.15);
+	max-width: 400px;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	color: #222;
+	transition: all 0.3s ease;
+}
+
+#userInfoResult p {
+	margin: 10px 0;
+	font-size: 16px;
+	line-height: 1.4;
+}
+
+#changePasswordResult p strong {
+	color: #0056b3;
+	font-weight: 700;
+}
+#btnGetProducts {
+    padding: 8px 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btnGetProducts:hover {
+    background-color: #2980b9;
+}
+
+#productList {
+    margin-top: 20px;
+}
+
+.product-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.product-table th, .product-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.product-table th {
+    background-color: #f2f2f2;
+}
+/* Vị trí nút Tùy chọn */
+.options-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    text-align: right;
+}
+
+/* Nút chính Tùy chọn */
+#btnOptions {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1890ff;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+#btnOptions:hover {
+    background-color: #1677c9;
+}
+
+/* Menu xổ xuống */
+#optionsMenu {
+    margin-top: 8px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    display: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+#optionsMenu button {
+    margin: 5px 0;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    width: 100%;
+    text-align: left;
+}
+
+/* Style từng nút trong menu */
+#optionsMenu button[type="submit"] {
+    background: #ff4d4f;
+    color: white;
+}
+#optionsMenu button[type="submit"]:hover {
+    background: #d9363e;
+}
+
+#btnUserInfo {
+    background: #52c41a;
+    color: white;
+}
+#btnUserInfo:hover {
+    background: #389e0d;
+}
+
+#show-change-password {
+    background: #faad14;
+    color: white;
+}
+#show-change-password:hover {
+    background: #d48806;
+}
